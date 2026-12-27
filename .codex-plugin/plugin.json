@@ -1,0 +1,23 @@
+{
+  "name": "allowonly",
+  "version": "1.0.1",
+  "description": "Connect to AllowOnly.com over remote MCP for scoped, OAuth-backed privacy-filtered access to your connected apps and workspaces.",
+  "author": {
+    "name": "AllowOnly",
+    "email": "support@allowonly.com",
+    "url": "https://www.allowonly.com"
+  },
+  "homepage": "https://www.allowonly.com",
+  "repository": "https://github.com/subhahu2/allowonly-plugin",
+  "license": "MIT",
+  "keywords": [
+    "allowonly",
+    "mcp",
+    "privacy",
+    "oauth",
+    "access-control",
+    "gateway",
+    "security"
+  ],
+  "mcpServers": "./.mcp.json"
+}
