@@ -1,0 +1,6 @@
+.env
+.env.*
+.gemini-extension-install.json
+*.log
+.DS_Store
+Thumbs.db
