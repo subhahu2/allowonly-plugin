@@ -17,7 +17,7 @@ Instead of connecting third-party apps directly to your AI client with broad per
 Install from this GitHub repository using the Antigravity CLI:
 
 ```bash
-agy plugin install https://github.com/<owner>/<repo>
+agy plugin install https://github.com/subhahu2/allowonly-plugin
 ```
 
 Or validate locally before installing:
@@ -36,7 +36,7 @@ Once installed, open **Plugins > Installed** (or **Additional Options (...) > MC
 Install as a Gemini CLI extension from GitHub:
 
 ```bash
-gemini extensions install https://github.com/<owner>/<repo>
+gemini extensions install https://github.com/subhahu2/allowonly-plugin
 ```
 
 Or link a local clone for testing:

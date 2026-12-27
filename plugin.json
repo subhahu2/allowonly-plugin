@@ -16,6 +16,7 @@
     "url": "https://www.allowonly.com"
   },
   "homepage": "https://www.allowonly.com",
+  "repository": "https://github.com/subhahu2/allowonly-plugin",
   "license": "MIT",
   "keywords": [
     "allowonly",
