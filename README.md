@@ -1,5 +1,13 @@
 # AllowOnly
 
+[![Official MCP Registry](https://img.shields.io/badge/MCP_Registry-io.github.subhahu2%2Fallowonly-0f766e?style=flat-square)](https://registry.modelcontextprotocol.io/v0.1/servers?search=allowonly)
+[![AllowOnly MCP connector](https://glama.ai/mcp/connectors/io.github.subhahu2/allowonly/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.subhahu2/allowonly)
+[![Listed on MCP Anytime](https://img.shields.io/badge/MCP_Anytime-Listed-14b8a6?style=flat-square)](https://mcp.aianytime.net/s/allowonly/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
+
+[![Add to Cursor](https://img.shields.io/badge/Cursor-Add_AllowOnly_MCP-000000?style=for-the-badge&logo=cursor&logoColor=white)](https://cursor.com/install-mcp?name=allowonly&config=eyJ1cmwiOiJodHRwczovL3d3dy5hbGxvd29ubHkuY29tL21jcCJ9)
+[![Install in VS Code](https://img.shields.io/badge/VS_Code-Install_AllowOnly_MCP-0098FF?style=for-the-badge&logo=visualstudiocode&logoColor=white)](https://vscode.dev/redirect/mcp/install?name=allowonly&config=%7B%22name%22%3A%22allowonly%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fwww.allowonly.com%2Fmcp%22%7D)
+
 Connect your AI assistant or IDE to [AllowOnly](https://www.allowonly.com), a privacy gateway and access-control layer for remote Model Context Protocol (MCP) connections.
 
 Instead of connecting third-party apps directly to every AI client with broad permissions, AllowOnly exposes a single OAuth-backed Streamable HTTP endpoint (`https://www.allowonly.com/mcp`) where you control which apps, read actions, fields, and redaction rules are permitted.
@@ -36,7 +44,7 @@ Inside Gemini CLI, authenticate over OAuth:
 
 ### Cursor
 
-Install via Cursor Marketplace once listed, or add the remote MCP server directly to `~/.cursor/mcp.json` (or `.cursor/mcp.json`):
+Click **Add to Cursor** above, install via Cursor Marketplace once listed, or add the remote MCP server directly to `~/.cursor/mcp.json` (or `.cursor/mcp.json`):
 
 ```json
 {
@@ -57,11 +65,9 @@ Register this repository as a marketplace and install the plugin:
 /plugin install allowonly@allowonly
 ```
 
-### OpenAI Codex / ChatGPT & VS Code (Official MCP Registry)
+### VS Code & OpenAI Codex / ChatGPT
 
-This repository includes `.codex-plugin/plugin.json` for Codex/ChatGPT and `server.json` (`io.github.subhahu2/allowonly`) for the Official MCP Registry (`registry.modelcontextprotocol.io`), which also feeds VS Code's Customization Marketplace and downstream directories.
-
-For manual VS Code configuration (`.vscode/mcp.json`):
+Click **Install in VS Code** above, or add this to `.vscode/mcp.json`:
 
 ```json
 {
@@ -73,6 +79,15 @@ For manual VS Code configuration (`.vscode/mcp.json`):
   }
 }
 ```
+
+This repository also includes `.codex-plugin/plugin.json` for Codex/ChatGPT and `server.json` (`io.github.subhahu2/allowonly`) for the Official MCP Registry (`registry.modelcontextprotocol.io`).
+
+## Live Listings & Directories
+
+- **Official MCP Registry:** [`io.github.subhahu2/allowonly`](https://registry.modelcontextprotocol.io/v0.1/servers?search=allowonly) (`v1.0.1`) · domain-verified [`com.allowonly.www/gateway`](https://registry.modelcontextprotocol.io/v0.1/servers?search=allowonly) (`v0.2.0`)
+- **Glama Connectors:** [io.github.subhahu2/allowonly](https://glama.ai/mcp/connectors/io.github.subhahu2/allowonly) · [com.allowonly.www/gateway](https://glama.ai/mcp/connectors/com.allowonly.www/gateway)
+- **MCP Anytime:** [mcp.aianytime.net/s/allowonly/](https://mcp.aianytime.net/s/allowonly/) (nightly live MCP handshake & context-cost check)
+- **Awesome MCP Servers:** [mcpservers.org](https://mcpservers.org/)
 
 ## Example Prompts
 
