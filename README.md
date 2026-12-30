@@ -82,6 +82,14 @@ Click **Install in VS Code** above, or add this to `.vscode/mcp.json`:
 
 This repository also includes `.codex-plugin/plugin.json` for Codex/ChatGPT and `server.json` (`io.github.subhahu2/allowonly`) for the Official MCP Registry (`registry.modelcontextprotocol.io`).
 
+### More MCP Clients (Cline, Zed, Block Goose, Windsurf)
+
+- **Cline:** In MCP Settings → **Remote Servers**, add `https://www.allowonly.com/mcp` as **Streamable HTTP** (see [llms-install.md](llms-install.md) for agent-guided setup).
+- **Zed:** Add `"context_servers": { "allowonly": { "url": "https://www.allowonly.com/mcp" } }` in Zed `settings.json`.
+- **Block Goose:** Run `goose configure` → **Add Extension** → **Remote Extension (Streamable HTTP)** → `https://www.allowonly.com/mcp`.
+- **Windsurf:** Add `"allowonly": { "serverUrl": "https://www.allowonly.com/mcp" }` under `mcpServers` in `~/.codeium/windsurf/mcp_config.json`.
+- **Cherry Studio / LibreChat / Continue:** Add `https://www.allowonly.com/mcp` as a Streamable HTTP remote MCP server with OAuth.
+
 ## Live Listings & Directories
 
 - **Official MCP Registry:** [`io.github.subhahu2/allowonly`](https://registry.modelcontextprotocol.io/v0.1/servers?search=allowonly) (`v1.0.1`) · domain-verified [`com.allowonly.www/gateway`](https://registry.modelcontextprotocol.io/v0.1/servers?search=allowonly) (`v0.2.0`)
@@ -118,7 +126,9 @@ This repository also includes `.codex-plugin/plugin.json` for Codex/ChatGPT and 
 | `.codex-plugin/plugin.json` | OpenAI Codex / ChatGPT plugin manifest |
 | `server.json` | Official MCP Registry manifest (`io.github.subhahu2/allowonly`) |
 | `.github/workflows/publish-mcp.yml` | GitHub Actions workflow publishing `server.json` via OIDC on `v*` tags |
+| `llms-install.md` | Agent-readable setup instructions for Cline and other MCP clients |
 | `assets/logo.png` | Official AllowOnly logo mark (300×300 transparent PNG with ~10% padding) |
+| `assets/logo-400.png` | Official AllowOnly logo mark (400×400 transparent PNG for marketplaces requiring 400×400 icons) |
 | `LICENSE` | MIT License |
 
 ## Support
