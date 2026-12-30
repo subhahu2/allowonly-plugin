@@ -3,6 +3,7 @@
 [![Official MCP Registry](https://img.shields.io/badge/MCP_Registry-io.github.subhahu2%2Fallowonly-0f766e?style=flat-square)](https://registry.modelcontextprotocol.io/v0.1/servers?search=allowonly)
 [![AllowOnly MCP connector](https://glama.ai/mcp/connectors/io.github.subhahu2/allowonly/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.subhahu2/allowonly)
 [![Listed on MCP Anytime](https://img.shields.io/badge/MCP_Anytime-Listed-14b8a6?style=flat-square)](https://mcp.aianytime.net/s/allowonly/)
+[![Product Hunt Launch](https://img.shields.io/badge/Product_Hunt-Launching_Jan_6%2C_2027-FF6154?style=flat-square&logo=producthunt&logoColor=white)](https://www.producthunt.com/products/allowonly?launch=allowonly)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
 
 [![Add to Cursor](https://img.shields.io/badge/Cursor-Add_AllowOnly_MCP-000000?style=for-the-badge&logo=cursor&logoColor=white)](https://cursor.com/install-mcp?name=allowonly&config=eyJ1cmwiOiJodHRwczovL3d3dy5hbGxvd29ubHkuY29tL21jcCJ9)
@@ -11,6 +12,11 @@
 Connect your AI assistant or IDE to [AllowOnly](https://www.allowonly.com), a privacy gateway and access-control layer for remote Model Context Protocol (MCP) connections.
 
 Instead of connecting third-party apps directly to every AI client with broad permissions, AllowOnly exposes a single OAuth-backed Streamable HTTP endpoint (`https://www.allowonly.com/mcp`) where you control which apps, read actions, fields, and redaction rules are permitted.
+
+## Demos
+
+- **Overview:** [Your AI Sees Only What You Allow | AllowOnly — MCP Privacy Gateway](https://www.youtube.com/watch?v=4YM1HF-7EUQ)
+- **Walkthrough:** [5 Real-World Ways to Protect Your Data When Using AI (AllowOnly MCP Demo)](https://www.youtube.com/watch?v=gLFNlUWoTbU)
 
 ## Prerequisites
 
@@ -95,7 +101,9 @@ This repository also includes `.codex-plugin/plugin.json` for Codex/ChatGPT and 
 - **Official MCP Registry:** [`io.github.subhahu2/allowonly`](https://registry.modelcontextprotocol.io/v0.1/servers?search=allowonly) (`v1.0.1`) · domain-verified [`com.allowonly.www/gateway`](https://registry.modelcontextprotocol.io/v0.1/servers?search=allowonly) (`v0.2.0`)
 - **Glama Connectors:** [io.github.subhahu2/allowonly](https://glama.ai/mcp/connectors/io.github.subhahu2/allowonly) · [com.allowonly.www/gateway](https://glama.ai/mcp/connectors/com.allowonly.www/gateway)
 - **MCP Anytime:** [mcp.aianytime.net/s/allowonly/](https://mcp.aianytime.net/s/allowonly/) (nightly live MCP handshake & context-cost check)
-- **Awesome MCP Servers:** [mcpservers.org](https://mcpservers.org/)
+- **MCP Directories:** [mcpservers.org](https://mcpservers.org/) · [grok-build.directory/plugins/allowonly](https://grok-build.directory/plugins/allowonly)
+- **Curated Awesome Lists (Merged):** [rohitg00/awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) · [AIAnytime/Awesome-MCP-Servers](https://github.com/AIAnytime/Awesome-MCP-Servers) · [WagnerAgent/awesome-mcp-servers-devops](https://github.com/WagnerAgent/awesome-mcp-servers-devops)
+- **Product Pages:** [Product Hunt (launching Jan 6, 2027)](https://www.producthunt.com/products/allowonly?launch=allowonly) · [Indie Hackers](https://www.indiehackers.com/product/allowonly)
 
 ## Example Prompts
 
@@ -106,6 +114,8 @@ This repository also includes `.codex-plugin/plugin.json` for Codex/ChatGPT and 
 ## Endpoint & OAuth Details
 
 - **MCP Endpoint:** `https://www.allowonly.com/mcp` (Streamable HTTP)
+- **AI Catalog:** `https://www.allowonly.com/.well-known/ai-catalog.json`
+- **MCP Server Card:** `https://www.allowonly.com/mcp/server-card`
 - **OAuth Discovery:** `https://www.allowonly.com/.well-known/oauth-protected-resource/mcp`
 - **Authorization Server:** `https://www.allowonly.com/.well-known/oauth-authorization-server`
 - **Authentication:** OAuth 2.0 Authorization Code flow with PKCE (`S256`) and Dynamic Client Registration (`/oauth/register`)
@@ -134,6 +144,9 @@ This repository also includes `.codex-plugin/plugin.json` for Codex/ChatGPT and 
 ## Support
 
 - Website: [https://www.allowonly.com](https://www.allowonly.com)
+- Setup Guide: [https://www.allowonly.com/connect](https://www.allowonly.com/connect)
+- Privacy Policy: [https://www.allowonly.com/privacy](https://www.allowonly.com/privacy)
+- Terms of Service: [https://www.allowonly.com/terms](https://www.allowonly.com/terms)
 - Email: [support@allowonly.com](mailto:support@allowonly.com)
 
 ## License
